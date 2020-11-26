@@ -24,16 +24,16 @@ The interesting variables in these specific datasets are:
 
 
 ### Ideas and concepts
-##### Intro
+#### Intro
 So I wanted to tell a story. I start my concept with an intro of what the issue is. In my case this is keeping the car outside of the city because cities get too crowded. There is hardly any parking possibilities left in the innercity and the ones that are available are very expensive. But there is a solution. And this is the second part of the intro of my concept. The solution is Park & Ride facilities. 
  
-##### Insight in Park & Ride
+#### Insight in Park & Ride
 After the intro, I want to start giving insights into the Park & Ride facilities. How many are there in The Netherlands? How much capacity is there for cars? And what about an individual city? Since there are so many cities in The Netherlands and not all of them are interesting, I want to give users control to search for their interests. This will give an information block on the Park & Ride facilities and their capacity for each entered city.  
 
-##### Dive into details 
+#### Dive into details 
 The third part of the webpage will dive into details of the Randstad cities with a bar chart which shows all the Park & Ride facilities in the Randstad and their capacity. Using the filter option, you add up all capacities for each Randstad city showing a total value for each city.  
   
-##### Conclusion
+#### Conclusion
 At last, I will give a conclusion of my insights. It's not that one is better than another. But there is probably one city that uses the Park & Ride facilities a lot and a city that uses it less for whatever reason. Reasons could be tourism or not having issues with cars in the city.
   
 Below here an example of my concept. The pink lines are viewports.  
