@@ -1,4 +1,4 @@
-[:earth_americas: live website](https://nathanneelis.github.io/frontend-data/index.html)  
+[:earth_americas: live website](https://nathanneelis.github.io/frontend-applications)  
   
 ### :cactus: Assignment
 #### [:scroll: Debrief](https://github.com/NathanNeelis/frontend-applications/wiki/Debrief)  
