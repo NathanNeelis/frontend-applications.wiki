@@ -6,5 +6,6 @@
 [:bulb: Concept](https://github.com/NathanNeelis/frontend-applications/wiki/concept)   
 
 #### :student: Learning progress & Process
-[:arrow_forward: React]()  
+[:arrow_forward: Using React]()  
+[:mag: Merits of Framework React]()  
 [:mag: Process]()  
