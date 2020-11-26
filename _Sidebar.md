@@ -5,10 +5,12 @@
 [:thought_balloon: Insights](https://github.com/NathanNeelis/frontend-applications/wiki/Insights)  
 [:bulb: Concept](https://github.com/NathanNeelis/frontend-applications/wiki/concept)   
 
+***
+
 #### :student: Learning progress & Process
 [:question: React or not](https://github.com/NathanNeelis/frontend-applications/wiki/React-or-not)  
 [:metal: **Using React**](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react)  
->[Components](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Components)  
+> [Components](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Components)  
 [Hooks](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Hooks)  
 [State](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#State)  
 [Local Storage](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#local-storage)  
