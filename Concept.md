@@ -4,23 +4,11 @@ The cities become busier and busier every year. In the centrum areas of the citi
 But there is another group, these are the people that want to travel by train, but cannot park their car at the train station. Take for example Amsterdam Central station, it's nearly impossible to park your car near and if you are able to find a parking garage, you probably pay a high amount. The P+R parking areas are also a solution for this group, park your car for a reasonable or sometimes even free, depending on what city, and travel to the train station with other public transport.  
 
 ### Research questions
-
-**Main research question: Which city uses the Park and Ride parking areas the most to keep cars from their city center?**
-> Assumption: My guess would be that Amsterdam would be using the P+R facilities the most because of the environmental zone (milieuzone).  
-
-**Sub question 1:** Are all Randstad cities providing P+R parking areas?   
-> Assumption: I assume that all Randstad cities have P+R parking areas because it's such a good option to get people to leave their car and don't overcrowd the city center with vehicles.  
-
-**Sub question 2:** What about cities outside of the Randstad?  
-> Assumption: I assume that some of the bigger cities outside of the Randstad will have P+R parking places, also for their train stations. I think it also depends on how much parking space there is at the train stations itself and if the city centers try to ward off cars.  
-
-**Sub question 3:** Is there a difference in rate for the Randstad cites and outside?  
-> Assumption: I think the P+R services are more often paid than free in the Randstad and often more free than paid outside of the Randstad. But I also think that although it probably is paid inside the Randstad, there are more special offers or arrangements with public transport.  
-  
-**Sub question 4:** How long does it take to reach your destination from the P+R? 
-> Assumption: I'm interested to find out which is the best P+R near a city to reach the train station, but also I'm interested if the rate is higher because of its better location.  
-
-
+**Main research question: Which city uses the Park and Ride parking areas the best to keep cars from their city center?**   
+**Sub question 1:** Which Randstad cities facilitates the Park and Ride concept the best?  
+**Sub question 2:** How many facilities are there?  
+**Sub question 3:** What is the capicity?  
+**Sub question 4:** How much do our major cities (Randstad) use Park & Ride falicities?
 
 ### Which data do I need?
 [NPR open dataset: parking data v2](https://npropendata.rdw.nl/parkingdata/v2/)  
@@ -35,25 +23,18 @@ The interesting variables in these specific datasets are:
 * Rates - _there is information about the rates of the facilities, but it's hard to get_
 
 
-### Concept main research question & sub question 1
-To give insight into the main research question and the first subquestion I made two different sketches, a violin plot and a radar chart.  
-I decided to go with the radar-chart because I think it a better overview of the 3 different layers of data that I want to communicate.  
+### Ideas and concepts
+##### Intro
+So I wanted to tell a story. I start my concept with an intro of what the issue is. In my case this is keeping the car outside of the city because cities get too crowded. There is hardly any parking possibilities left in the innercity and the ones that are available are very expensive. But there is a solution. And this is the second part of the intro of my concept. The solution is Park & Ride facilities. 
+ 
+##### Insight in Park & Ride
+After the intro, I want to start giving insights into the Park & Ride facilities. How many are there in The Netherlands? How much capacity is there for cars? And what about an individual city? Since there are so many cities in The Netherlands and not all of them are interesting, I want to give users control to search for their interests. This will give an information block on the Park & Ride facilities and their capacity for each entered city.  
+
+##### Dive into details 
+The third part of the webpage will dive into details of the Randstad cities with a bar chart which shows all the Park & Ride facilities in the Randstad and their capacity. Using the filter option, you add up all capacities for each Randstad city showing a total value for each city.  
   
-#### Violin plot sketch
-The below sketch visualizes the amount of paid and free P+R parking areas in 9 of the Randstad cities.  
-It was already dark, so I just noticed I used both green and blue colors in the free section. This should all have been green!  
-_The data is has been made up just to show an idea of visualization without gathering all data just yet._   
-![PR_Violinplot-digital](https://user-images.githubusercontent.com/55492381/98223078-ea617680-1f51-11eb-8797-5ed6e71e4746.jpg)
+##### Conclusion
+At last, I will give a conclusion of my insights. It's not that one is better than another. But there is probably one city that uses the Park & Ride facilities a lot and a city that uses it less for whatever reason. Reasons could be tourism or not having issues with cars in the city.
   
-#### Radar chart
-The below sketch visualizes the total amount and the amount divided between paid and free P+R parking areas in 9 of the Randstad cities.  
-_The data is has been made up just to show an idea of visualization without gathering all data just yet._  
-![PR_RadarChart-digitaal](https://user-images.githubusercontent.com/55492381/98220139-2b578c00-1f4e-11eb-8a87-c259ca875acc.jpg)  
-  
-### Concept sub question 2
-To answer subquestion 2 about the difference in rates for each P+R I figures a (connected) scatter plot would be a decent visualization. I however made the sketch below connected, but I am not sure yet if that aids the purpose of showing the different rates. I might just go with a normal scatter plot.   
-![PR_connectedScatterPlot](https://user-images.githubusercontent.com/55492381/98225913-9c4e7200-1f55-11eb-8a07-095dd27746ee.jpg)
-  
-### Concept sub question 3 & 4
-To show the difference in time to reach their destination I thought a bullet chart would suffice. Adding and comparing makes it quick, easy to see which the best P+R parking area of their destination is. However, I didn't add the rate value yet, something to think about later.  
-![PR_BulletChart-digital](https://user-images.githubusercontent.com/55492381/98228798-63180100-1f59-11eb-9955-1992e18a7abc.jpg)
+Below here an example of my concept. The pink lines are viewports.  
+![concept](https://user-images.githubusercontent.com/55492381/100363774-7e78a800-2ffd-11eb-8a76-0c75c0731b03.png)
