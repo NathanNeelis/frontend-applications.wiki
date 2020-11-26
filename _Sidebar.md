@@ -15,4 +15,5 @@
 * [State](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#State)  
 * [Local Storage](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#local-storage)  
 * [Deploying](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Deploy)  
-* [D3 in React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#D3-in-React) 
+* [D3 in React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#D3-in-React)  
+* [Routing in React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#routing-in-react)  
