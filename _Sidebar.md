@@ -7,12 +7,12 @@
 
 ***
 
-#### :student: Learning progress & Process
-[:question: React or not](https://github.com/NathanNeelis/frontend-applications/wiki/React-or-not)  
-[:metal: **Using React**](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react)  
-> [Components](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Components)  
-[Hooks](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Hooks)  
-[State](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#State)  
-[Local Storage](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#local-storage)  
-[Deploying](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Deploy)  
-[D3 in React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#D3-in-React) 
+### :student: Learning progress & Process
+#### [:question: React or not](https://github.com/NathanNeelis/frontend-applications/wiki/React-or-not)  
+#### [:metal: Using React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react)  
+* [Components](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Components)  
+* [Hooks](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Hooks)  
+* [State](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#State)  
+* [Local Storage](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#local-storage)  
+* [Deploying](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Deploy)  
+* [D3 in React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#D3-in-React) 
