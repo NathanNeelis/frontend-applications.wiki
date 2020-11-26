@@ -8,4 +8,3 @@
 #### :student: Learning progress & Process
 [:mag: Merits of Framework]()  
 [:arrow_forward: Using React]()  
-[:mag: Process]()  
