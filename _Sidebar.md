@@ -6,7 +6,7 @@
 [:bulb: Concept](https://github.com/NathanNeelis/frontend-applications/wiki/concept)   
 
 #### :student: Learning progress & Process
-[:mag: Merits of Framework]()  
+[:mag: React or not](https://github.com/NathanNeelis/frontend-applications/wiki/React-or-not)  
 [:arrow_forward: **Using React**](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react)  
 >[Components](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Components)  
 [Hooks](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Hooks)  
