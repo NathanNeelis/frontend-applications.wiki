@@ -2,11 +2,11 @@
 Since I had zero experience with frameworks, React felt like it was super complicated having looked at some code examples, hard to understand. But this course might be the final push I needed to dive in. So I started with the documentation. I read a lot about how components work and how you can use a lifecycle method. After reading I started off with some tutorial exercises on FreeCodeCamp.org. This helped me to get started and learned me a great deal. However, these exercises use classes instead of Hooks. So when I thought I got the gist of it, I had to switch to Hooks. This took some more time to get used to.
 
 ### Content
-[Components]()
-[Hooks]()
-[State]()
-[Local Storage]()
-[Deploying]()
+[Components](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Components)  
+[Hooks](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Hooks)  
+[State](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#State)  
+[Local Storage](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#local-storage)  
+[Deploying](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Deploy)  
 
 ### Components
 Components are small blocks of code that you can re-use to render a website. 
