@@ -246,3 +246,57 @@ export default function MakeVisualization(props) {
     );
 }
 ```
+
+### Routing in React
+Routing was not really necessary for my porject but I did want to learn how this worked for future projects.  
+So on my webpage, I created a simple about route with a page that informs the reader about me and links to my Github and Linkedin.  
+But how does routing work in React? Well, it's fairly easy actually since there is a package for it!  
+Its called React Router. After installing you have to import some functions to get it working but there is very good [documentation](https://reactrouter.com/web/guides/quick-start) on it. Your whole app goes into the router. Here you can create a navigation that doesn't have to be reloaded on page switches. In the router below the navigation, you create a `switch` with `links` to new pages.  
+Below here is an example of how I implemented routing in React
+```javascript
+import { BrowserRouter as Router, Switch, Route } from "react-router-dom";
+
+export default function App () {
+
+  return (
+    <Router>
+     <div className="App" style={ AppStyle }>
+      <Navigation />
+        <Switch>
+          <Route exact path="/frontend-applications">
+            <Home />
+          </Route>
+          <Route path="/frontend-applications/about">
+            <About />
+          </Route>
+        </Switch>
+      </div>
+    </Router>
+  )
+}
+```
+The `<Home />` function contains all react components that I use for the homepage. The `<About />` function contains all the content for my about page. Above that, there is a `<Navigation />` function that doesn't switch when the user goes to a different page.
+  
+The navigation looks like this:
+```javascript
+import { Link } from "react-router-dom";
+
+export default function Navigation(){
+    return (
+    <div className="navigation">
+        <ul>
+            <li>
+                <Link to="/frontend-applications">Home</Link>
+            </li>
+            <li>
+                <Link to="/frontend-applications/about">About</Link>
+            </li>
+        </ul>
+    </div>
+    );
+}
+```
+The reason for the `/frontend-applications` link is because I had to deploy it on Github Pages, and if I don't set it to this value, it removes the rest of the URL. So my Github page will be `https://nathanneelis.github.io/` and that only shows the menu.  
+  
+Below a gif to visualize the routing.
+![routing](https://user-images.githubusercontent.com/55492381/100386996-32425d80-3027-11eb-8db7-5aa83aaff48f.gif)
