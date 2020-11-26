@@ -1,10 +1,10 @@
 When looking through all the parking datasets I came up with some questions to research.  
 
 ### Insights:
-[How many parking spots, electric, disabled](https://github.com/NathanNeelis/frontend-data/wiki/Insights#how-many-normal-electric-and-disabled-parking-spots)  
-[Train stations and parking spots](https://github.com/NathanNeelis/frontend-data/wiki/Insights#at-which-train-stations-are-there-parking-spots)  
-[Looking through the data](https://github.com/NathanNeelis/frontend-data/wiki/Insights#looking-at-the-data)  
-[ANWB & TomTom api data. Promosing!](https://github.com/NathanNeelis/frontend-data/wiki/Insights#finding-some-more-data)  
+[How many parking spots, electric, disabled](https://github.com/NathanNeelis/frontend-applications/wiki/Insights#how-many-normal-electric-and-disabled-parking-spots)  
+[Train stations and parking spots](https://github.com/NathanNeelis/frontend-applications/wiki/Insights#at-which-train-stations-are-there-parking-spots)  
+[Looking through the data](https://github.com/NathanNeelis/frontend-applications/wiki/Insights#looking-at-the-data)  
+[ANWB & TomTom api data. Promosing!](https://github.com/NathanNeelis/frontend-applications/wiki/Insights#finding-some-more-data)  
 
 ### How many normal, electric, and disabled parking spots?
 Dataset: [Specifications parking area](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)  
