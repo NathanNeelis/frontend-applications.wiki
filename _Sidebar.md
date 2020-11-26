@@ -1,5 +1,5 @@
 [:earth_americas: live website](https://nathanneelis.github.io/frontend-applications)  
-  
+***
 ### :cactus: Assignment
 #### [:scroll: Debrief](https://github.com/NathanNeelis/frontend-applications/wiki/Debrief)  
 #### [:thought_balloon: Insights](https://github.com/NathanNeelis/frontend-applications/wiki/Insights)  
