@@ -51,10 +51,136 @@ return (
 
 ```
 
-### Hooks
+As I started writing components, I still used classes.  
+The example below is a simple counter that is a class.  
+```javascript
+export default class Counter extends React.Component {
+    constructor(props) {
+      super(props);
+      this.state = {
+        count: 0
+      };
 
-### Lifecycle
+      this.increment = this.increment.bind(this)
+      this.decrement = this.decrement.bind(this)
+      this.reset = this.reset.bind(this)
+
+    }
+
+    increment(){
+      this.setState(state => ({
+        count: state.count + 1
+      }));
+    }
+  
+    decrement(){
+      this.setState(state => ({
+        count: state.count - 1
+      }));
+    }
+  
+    reset(){
+      this.setState( () => ({
+        count: 0
+      }));
+    }
+  
+
+    render() {
+      return (
+        <div>
+          <button className='inc' onClick={this.increment}>Increment!</button>
+          <button className='dec' onClick={this.decrement}>Decrement!</button>
+          <button className='reset' onClick={this.reset}>Reset</button>
+          <h1>Current Count: {this.state.count}</h1>
+        </div>
+      );
+    }
+  };
+```
+When you use state in classes you have to bind 'this', to update the values. Using hooks this code is much shorter and easier to write once you understand how the hooks work.  
+
+### Hooks
+So Hooks replace the class components. There are a few rules to use hooks:  
+> Only call hooks at the top level and don’t call Hooks inside loops, conditions, or nested functions.  
+
+Back to the count component shown earlier in classes. Below here is the same result but then using Hooks. 
+```javascript
+export default function CounterHook () {
+    const [count, setCount] = useState(0)
+  
+    return (
+        <div>
+          <button className='inc' onClick={() => setCount(count + 1)}>Increment!</button>
+          <button className='dec' onClick={() => setCount(count - 1)}>Decrement!</button>
+          <button className='reset' onClick={() => setCount(0)}>Reset</button>
+          <h1>Current Count: {count}</h1>
+        </div>
+      );
+}
+```
+As you can see, using hooks is very clean and short. It is also better to read once you understand how the state works in Hooks.
+
+
+### State
+In state you have a useState and a setState.  
+useState is the initial state, it is often set to `0` or `null`. 
+the setState is the state that updates the useState on changes and rerenders that component.  
+I used state on different occasions but in the example below I use it to fetch my data.
+```javascript
+export default function App () {
+const [allData, setAllData] = useState(null);
+
+useEffect (() => {
+  async function fetchData() {
+    const endpointNPR = 'url';
+    const response = await fetch(endpointNPR);
+    const data = await response.json();
+
+    setAllData(data);
+  }
+  fetchData()
+  
+
+}, []);
+
+  return ();
+
+```
+As you can see in the example, the useState is null, but in the useEffect it updates the `allData` with new data which now returns my data.
+The `useEffect hook` updates the changed components. Pre hooks they where called `ComponentDidMount` and `ComponentWillUnmount` but now it is combined. 
+
+So if I would `console.log(data)` before the useEffect hook it will return `null` but if I would log it after the useEffect hook it will return my data.
 
 ### Local storage
+I had a bit of a struggle with the local storage in React. Laurens had shown us an example using plain javascript which I had some trouble getting to work in React. 
+Storing the variable in the local storage was easy, I did it by using an input value as shown in the example below:
+```javascript
+
+    useEffect (() => {
+        let storageValue = localStorage.getItem('city')
+        setCity(storageValue)
+        let cityName = document.getElementById('cityInput')
+        cityName.value = city
+        
+    }, [city]);
+
+    function getCityName(){
+        let cityName = document.getElementById('cityInput').value
+        let cityNameClean = cityName.charAt(0).toUpperCase() + cityName.slice(1)
+        storage.setItem('city', cityName)
+        // UPDATE COUNT VALUE
+        setMyCity(cityNameClean)
+    }
+    return (
+      <div className='cityInputContainer'>
+        <input id="cityInput" placeholder='Search for a city' />
+        <button id="submitBtn" type="button" onClick={getCityName}>
+         enter city
+        </button>
+      </div>
+```
+When I click on the button it fires the function getCityName. This stores the input value under `city` in the local storage. It also updates the state of `myCity` with the value of the input. But I also want the value in my input field whenever I have refreshed the page. So in the useEffect I replace the value of the input with the city name stored in the local storage.
 
 ### Deploy
+I deployed my react app on github pages. I was struggling with this until I got a [resource from Rick Groot](https://dzone.com/articles/how-to-deploy-react-apps-for-free-with-github-page) And I noticed I was nearly there. As I followed the steps I got my webpage running on Github pages by using the [NPM package GH pages](https://www.npmjs.com/package/gh-pages). Worth noting is that if you have already turned on your Github pages manually, you might to set it to the newly created branch.  
