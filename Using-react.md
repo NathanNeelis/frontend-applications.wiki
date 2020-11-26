@@ -7,6 +7,7 @@ Since I had zero experience with frameworks, React felt like it was super compli
 [State](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#State)  
 [Local Storage](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#local-storage)  
 [Deploying](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Deploy)  
+[D3 in React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#D3-in-React) 
 
 ### Components
 Components are small blocks of code that you can re-use to render a website. 
@@ -191,3 +192,57 @@ When I click on the button it fires the function getCityName. This stores the in
 
 ### Deploy
 I deployed my react app on github pages. I was struggling with this until I got a [resource from Rick Groot](https://dzone.com/articles/how-to-deploy-react-apps-for-free-with-github-page) And I noticed I was nearly there. As I followed the steps I got my webpage running on Github pages by using the [NPM package GH pages](https://www.npmjs.com/package/gh-pages). Worth noting is that if you have already turned on your Github pages manually, you might to set it to the newly created branch.  
+
+### D3 in React
+There are various ways to implement D3 in the react framework. For example, you can integrate D3 in a way that React handles everything, including the update of the visual. And there is also the approach that you let D3 handle as much as it possibly can without React interfering. I choose the latter, I embedded my D3 in a component but removed the fetching of the data. I let React handle the data fetching and sending it to the D3 visual by using props. See my code below:  
+#### Data fetching 
+```javascript
+    const [allData, setAllData] = useState(null);
+
+    useEffect (() => {
+    async function fetchData() {
+        const endpointNPR = 'https://gist.githubusercontent.com/NathanNeelis/b28e16c0433b12da6bc716b276901ae9/raw/402754fa45924af802d06c5672043153bb990d5b/NPR_park_and_ride';
+        const response = await fetch(endpointNPR);
+        const data = await response.json();
+
+        setAllData(data);
+    }
+    fetchData()
+```
+#### D3 visual component with sending data as props while passing it a transforming function
+The D3 visual is called `MakeVisualization`
+```javascript
+return (
+    {allData && <section id="d3BarChart">
+      <SubTitle title="Hoe goed facaliteren de randstad steden de Park & Rides mogelijkheden?"/>
+      <Intro content={introD3}/>
+      <MakeVisualization data={cleaningData(allData)}/>
+      <CTA target="#endConclusion" content="Lees de conclusie"/>
+    </section> }
+);
+```
+#### D3 embedding in React
+In this code example I create a useRef for the svg component which I send as arguments together with the data in a function that creates the barchart. This function is set in the lifecycle method `useEffect` so it handles changes.
+```javascript
+export default function MakeVisualization(props) {
+    const svgRef = useRef();
+
+    useEffect(() => {
+        CreateChart(props.data, svgRef)      
+    }, );
+
+    return (
+        <div>
+            <div className="container">
+                <div className="group">
+                    <input type="checkbox" id="xd" />
+                    <label htmlFor="xd">Click here to compare total P+R parking spaces for each Randstad city</label>
+                </div>
+            </div>
+            <div className="mainContainer">
+                <svg ref={svgRef}  style={ SvgStyle }></svg>
+            </div>
+        </div>
+    );
+}
+```
