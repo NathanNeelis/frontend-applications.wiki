@@ -8,3 +8,9 @@
 #### :student: Learning progress & Process
 [:mag: Merits of Framework]()  
 [:arrow_forward: Using React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react)  
+>[Components](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Components)  
+[Hooks](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Hooks)  
+[State](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#State)  
+[Local Storage](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#local-storage)  
+[Deploying](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#Deploy)  
+[D3 in React](https://github.com/NathanNeelis/frontend-applications/wiki/Using-react#D3-in-React) 
